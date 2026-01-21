@@ -1,0 +1,7 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+
+download_all_nodes_raw.py
